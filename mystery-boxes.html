@@ -917,12 +917,12 @@ select {
   }
 }
 
-/* TWO-COLUMN DESKTOP PRODUCT POPUPS */
+/* COMPACT VERTICAL DESKTOP POPUPS */
 
 @media screen and (min-width: 701px) {
 
   .modal {
-    padding: 18px;
+    padding: 12px;
   }
 
   .modal[style*="display: block"] {
@@ -934,14 +934,10 @@ select {
   .modal-box {
     position: relative;
     width: 100%;
-    max-width: 880px;
-    max-height: calc(100vh - 36px);
+    max-width: 600px;
+    max-height: calc(100vh - 24px);
     overflow-y: auto;
-    padding: 24px;
-    display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-    gap: 24px;
-    align-items: start;
+    padding: 14px 22px;
   }
 
   .modal-box .close {
@@ -953,72 +949,78 @@ select {
     font-size: 30px;
   }
 
-  .modal-details,
-  .modal-purchase {
-    min-width: 0;
-  }
-
-  .modal-purchase {
-    padding-top: 18px;
-  }
-
   .modal-box .product-image {
     width: 100%;
-    max-width: 210px;
+    max-width: 130px;
     margin: 0 auto;
   }
 
   .modal-box h2 {
     font-size: 25px;
-    margin: 12px 0 10px;
+    margin: 9px 0 6px;
+    text-align: center;
   }
 
   .modal-box .full-description {
-    font-size: 14px;
-    line-height: 1.45;
+    font-size: 13.5px;
+    line-height: 1.4;
     margin: 0;
   }
 
   .modal-box .faq-notice {
-    margin: 0 0 12px;
-    padding: 9px 12px;
+    margin: 8px 0;
+    padding: 6px 10px;
   }
 
   .modal-box label {
-    margin: 14px 0 7px;
+    margin: 9px 0 5px;
   }
 
   .modal-box select {
-    padding: 10px;
+    padding: 8px 10px;
   }
 
   .modal-box .availability {
-    margin-top: 10px;
+    margin-top: 7px;
+  }
+
+  .modal-box .quantity {
+    margin-top: 4px;
   }
 
   .modal-box .quantity button {
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
   }
 
   .modal-box .total {
-    margin-top: 16px;
-    font-size: 22px;
+    margin-top: 10px;
+    font-size: 21px;
   }
 
   .modal-box .final-sale-notice {
-    margin-top: 12px;
+    margin-top: 8px;
     font-size: 13px;
   }
 
   .modal-box .add-cart {
-    padding: 12px;
+    padding: 10px;
+  }
+
+  .modal-box .cart-message {
+    min-height: 0;
+    margin-top: 6px;
+    font-size: 13px;
+  }
+
+  .modal-box .cart-message:empty {
+    display: none;
   }
 
   .modal-box .colony-message,
   .modal-box .adult-warning {
-    margin: 12px 0;
-    padding: 12px;
+    margin: 10px 0;
+    padding: 10px;
     font-size: 13px;
     line-height: 1.4;
   }
@@ -1029,21 +1031,24 @@ select {
 
 }
 
-/* SHORTER DESKTOP SCREENS */
+/* SHORTER DESKTOP WINDOWS */
 
-@media screen and (min-width: 701px) and (max-height: 680px) {
+@media screen and (min-width: 701px) and (max-height: 650px) {
 
   .modal-box {
-    padding: 18px;
-    gap: 18px;
+    padding: 12px 20px;
   }
 
   .modal-box .product-image {
-    max-width: 170px;
+    max-width: 100px;
   }
 
   .modal-box h2 {
     font-size: 23px;
+  }
+
+  .modal-box .full-description {
+    line-height: 1.3;
   }
 
 }
@@ -1238,130 +1243,118 @@ select {
       &times;
     </span>
 
-    <!-- LEFT COLUMN: PRODUCT DETAILS -->
+    <img
+      src="coffin%20image.jpg"
+      alt="Witchy Mystery Ball Bundle"
+      class="product-image"
+    >
 
-    <div class="modal-details">
+    <h2>Witchy Mystery Ball Bundle</h2>
 
-      <img
-        src="coffin%20image.jpg"
-        alt="Witchy Mystery Ball Bundle"
-        class="product-image"
-      >
+    <p class="full-description">
 
-      <h2>Witchy Mystery Ball Bundle</h2>
+      Let the raven choose! Each mystery ball is hand-picked
+      with a surprise item ranging from witchy and weird to
+      macabre, cute, and sometimes wonderfully campy.
 
-      <p class="full-description">
+      <br><br>
 
-        Let the raven choose! Each mystery ball is hand-picked
-        with a surprise item ranging from witchy and weird to
-        macabre, cute, and sometimes wonderfully campy.
+      Your mystery picks may include crystals, witchy finds,
+      spooky items, metaphysical goodies, accessories, décor,
+      and other fun surprises.
 
-        <br><br>
+      <br><br>
 
-        Your mystery picks may include crystals, witchy finds,
-        spooky items, metaphysical goodies, accessories, décor,
-        and other fun surprises.
+      Every bundle is individually hand-picked, so the exact
+      contents will remain a mystery until you open them.
 
-        <br><br>
+    </p>
 
-        Every bundle is individually hand-picked, so the exact
-        contents will remain a mystery until you open them.
-
-      </p>
-
+    <div class="faq-notice">
+      Please read all
+      <a href="faq.html">FAQs</a>
+      before ordering.
     </div>
 
-    <!-- RIGHT COLUMN: PURCHASE OPTIONS -->
+    <label for="bundle">
+      Number of Picks
+    </label>
 
-    <div class="modal-purchase">
+    <select id="bundle" onchange="updatePrice()">
 
-      <div class="faq-notice">
-        Please read all
-        <a href="faq.html">FAQs</a>
-        before ordering.
-      </div>
+      <option value="6" data-price="36" data-stock="2">
+        6 Picks — $36.00
+      </option>
 
-      <label for="bundle">
-        Number of Picks
-      </label>
+      <option value="12" data-price="66" data-stock="2">
+        12 Picks — $66.00
+      </option>
 
-      <select id="bundle" onchange="updatePrice()">
+      <option value="17" data-price="96" data-stock="2">
+        17 Picks — $96.00
+      </option>
 
-        <option value="6" data-price="36" data-stock="2">
-          6 Picks — $36.00
-        </option>
+      <option value="22" data-price="120" data-stock="2">
+        22 Picks — $120.00
+      </option>
 
-        <option value="12" data-price="66" data-stock="2">
-          12 Picks — $66.00
-        </option>
+    </select>
 
-        <option value="17" data-price="96" data-stock="2">
-          17 Picks — $96.00
-        </option>
+    <div
+      id="witchyAvailability"
+      class="availability"
+      aria-live="polite"
+    >
+      2 Available
+    </div>
 
-        <option value="22" data-price="120" data-stock="2">
-          22 Picks — $120.00
-        </option>
+    <label>Quantity</label>
 
-      </select>
-
-      <div
-        id="witchyAvailability"
-        class="availability"
-        aria-live="polite"
-      >
-        2 Available
-      </div>
-
-      <label>Quantity</label>
-
-      <div class="quantity">
-
-        <button
-          id="witchyMinus"
-          type="button"
-          aria-label="Decrease quantity"
-          onclick="changeWitchyQuantity(-1)"
-          disabled
-        >
-          −
-        </button>
-
-        <span id="witchyQuantity">1</span>
-
-        <button
-          id="witchyPlus"
-          type="button"
-          aria-label="Increase quantity"
-          onclick="changeWitchyQuantity(1)"
-        >
-          +
-        </button>
-
-      </div>
-
-      <div class="total">
-
-        Total:
-        <span id="total">$36.00</span>
-
-      </div>
-
-      <p class="final-sale-notice">
-        FINAL SALE — NO RETURNS OR REFUNDS
-      </p>
+    <div class="quantity">
 
       <button
-        id="addCartButton"
-        class="add-cart"
-        onclick="addWitchyToCart()"
+        id="witchyMinus"
+        type="button"
+        aria-label="Decrease quantity"
+        onclick="changeWitchyQuantity(-1)"
+        disabled
       >
-        ADD TO CART
+        −
       </button>
 
-      <div id="cartMessage" class="cart-message"></div>
+      <span id="witchyQuantity">1</span>
+
+      <button
+        id="witchyPlus"
+        type="button"
+        aria-label="Increase quantity"
+        onclick="changeWitchyQuantity(1)"
+      >
+        +
+      </button>
 
     </div>
+
+    <div class="total">
+
+      Total:
+      <span id="total">$36.00</span>
+
+    </div>
+
+    <p class="final-sale-notice">
+      FINAL SALE — NO RETURNS OR REFUNDS
+    </p>
+
+    <button
+      id="addCartButton"
+      class="add-cart"
+      onclick="addWitchyToCart()"
+    >
+      ADD TO CART
+    </button>
+
+    <div id="cartMessage" class="cart-message"></div>
 
   </div>
 
@@ -1377,111 +1370,103 @@ select {
       &times;
     </span>
 
-    <div class="modal-details">
+    <img
+      src="Screenshot%202026-10-04%20120916.png"
+      alt="Black Cat Box"
+      class="product-image"
+    >
 
-      <img
-        src="Screenshot%202026-10-04%20120916.png"
-        alt="Black Cat Box"
-        class="product-image"
-      >
+    <h2>Black Cat Box</h2>
 
-      <h2>Black Cat Box</h2>
+    <p class="full-description">
 
-      <p class="full-description">
+      A specially curated mystery box for cat lovers!
 
-        A specially curated mystery box for cat lovers!
+      <br><br>
 
-        <br><br>
+      Each Black Cat Box contains
+      <strong>6 hand-picked cat-themed items</strong>
+      with a mix of cute, quirky, spooky, and fun feline
+      finds.
 
-        Each Black Cat Box contains
-        <strong>6 hand-picked cat-themed items</strong>
-        with a mix of cute, quirky, spooky, and fun feline
-        finds.
+      <br><br>
 
-        <br><br>
+      Every box is individually curated, so the exact
+      contents will remain a mystery until you open it.
 
-        Every box is individually curated, so the exact
-        contents will remain a mystery until you open it.
+      <br><br>
 
-        <br><br>
+      We strive to make every mystery box unique, but we
+      cannot guarantee that repeat items will never occur
+      across separate orders.
 
-        We strive to make every mystery box unique, but we
-        cannot guarantee that repeat items will never occur
-        across separate orders.
+    </p>
 
-      </p>
+    <div class="colony-message">
 
-      <div class="colony-message">
+      <strong>
+        50% of every Black Cat Box purchase goes toward
+        helping our stray cat colony.
+      </strong>
 
-        <strong>
-          50% of every Black Cat Box purchase goes toward
-          helping our stray cat colony.
-        </strong>
+      <br><br>
 
-        <br><br>
-
-        Your purchase helps us provide food, spay and neuter
-        care, medical care, and support for finding loving homes
-        for the cats and kittens in our colony.
-
-      </div>
+      Your purchase helps us provide food, spay and neuter
+      care, medical care, and support for finding loving homes
+      for the cats and kittens in our colony.
 
     </div>
 
-    <div class="modal-purchase">
+    <div class="faq-notice">
+      Please read all
+      <a href="faq.html">FAQs</a>
+      before ordering.
+    </div>
 
-      <div class="faq-notice">
-        Please read all
-        <a href="faq.html">FAQs</a>
-        before ordering.
-      </div>
+    <label for="catBundle">Box</label>
 
-      <label for="catBundle">Box</label>
+    <select id="catBundle" disabled>
 
-      <select id="catBundle" disabled>
+      <option value="36">
+        6 Items — $36.00
+      </option>
 
-        <option value="36">
-          6 Items — $36.00
-        </option>
+    </select>
 
-      </select>
+    <div class="availability">
+      SOLD OUT
+    </div>
 
-      <div class="availability">
-        SOLD OUT
-      </div>
+    <label>Quantity</label>
 
-      <label>Quantity</label>
+    <div class="quantity">
 
-      <div class="quantity">
-
-        <button disabled>−</button>
-        <span>1</span>
-        <button disabled>+</button>
-
-      </div>
-
-      <div class="total">
-
-        Total: <span>$36.00</span>
-
-      </div>
-
-      <p class="final-sale-notice">
-        FINAL SALE — NO RETURNS OR REFUNDS
-      </p>
-
-      <button
-        id="catAddCartButton"
-        class="add-cart"
-        onclick="addCatToCart()"
-        disabled
-      >
-        SOLD OUT
-      </button>
-
-      <div id="catCartMessage" class="cart-message"></div>
+      <button disabled>−</button>
+      <span>1</span>
+      <button disabled>+</button>
 
     </div>
+
+    <div class="total">
+
+      Total: <span>$36.00</span>
+
+    </div>
+
+    <p class="final-sale-notice">
+      FINAL SALE — NO RETURNS OR REFUNDS
+    </p>
+
+    <button
+      id="catAddCartButton"
+      class="add-cart"
+      onclick="addCatToCart()"
+      disabled
+    >
+      SOLD OUT
+    </button>
+
+    <div id="catCartMessage" class="cart-message"></div>
 
   </div>
 
@@ -1497,572 +1482,29 @@ select {
       &times;
     </span>
 
-    <div class="modal-details">
+    <img
+      src="Screenshot%202026-10-04%20132612.png"
+      alt="Witches After Dark"
+      class="product-image"
+    >
 
-      <img
-        src="Screenshot%202026-10-04%20132612.png"
-        alt="Witches After Dark"
-        class="product-image"
-      >
+    <h2>Witches After Dark</h2>
 
-      <h2>Witches After Dark</h2>
+    <div class="adult-warning">
 
-      <div class="adult-warning">
+      <strong>
+        18+ ONLY — Mature Content
+      </strong>
 
-        <strong>
-          18+ ONLY — Mature Content
-        </strong>
-
-        Witches After Dark is intended only for adults age 18
-        and older. Mystery items may contain nudity, profanity,
-        mature humor, adult themes, suggestive content, and other
-        items or content that cannot be included in our regular
-        mystery boxes.
-
-      </div>
-
-      <p class="full-description">
-
-        When the sun goes down, the raven gets a little darker.
-        Witches After Dark is an adults-only curated mystery box
-        filled with darker, bolder, and more mature surprises.
-
-        <br><br>
-
-        Each box contains
-        <strong>6 hand-picked items</strong> and is individually
-        curated while keeping the exact contents a mystery until
-        you open it.
-
-      </p>
+      Witches After Dark is intended only for adults age 18
+      and older. Mystery items may contain nudity, profanity,
+      mature humor, adult themes, suggestive content, and other
+      items or content that cannot be included in our regular
+      mystery boxes.
 
     </div>
 
-    <div class="modal-purchase">
+    <p class="full-description">
 
-      <div class="faq-notice">
-        Please read all
-        <a href="faq.html">FAQs</a>
-        before ordering.
-      </div>
-
-      <label for="afterDarkBundle">Box</label>
-
-      <select id="afterDarkBundle" disabled>
-
-        <option value="36">
-          6 Items — $36.00
-        </option>
-
-      </select>
-
-      <div class="availability">
-        SOLD OUT
-      </div>
-
-      <label>Quantity</label>
-
-      <div class="quantity">
-
-        <button disabled>−</button>
-        <span>1</span>
-        <button disabled>+</button>
-
-      </div>
-
-      <div class="total">
-
-        Total: <span>$36.00</span>
-
-      </div>
-
-      <p class="final-sale-notice">
-        FINAL SALE — NO RETURNS OR REFUNDS
-      </p>
-
-      <button
-        id="afterDarkAddCartButton"
-        class="add-cart"
-        onclick="addAfterDarkToCart()"
-        disabled
-      >
-        SOLD OUT
-      </button>
-
-      <div id="afterDarkCartMessage" class="cart-message"></div>
-
-    </div>
-
-  </div>
-
-</div>
-
-<!-- FOOTER -->
-
-<footer class="site-footer">
-
-  <img
-    src="lace.jpg"
-    class="footer-lace footer-lace-left"
-    alt=""
-  >
-
-  <img
-    src="lace.jpg"
-    class="footer-lace footer-lace-right"
-    alt=""
-  >
-
-  <div class="footer-inner">
-
-    <section class="footer-column">
-
-      <h3>QUICK LINKS</h3>
-
-      <ul>
-
-        <li>
-          <a href="about.html">About Us</a>
-        </li>
-
-        <li>
-          <a href="faq.html">FAQ</a>
-        </li>
-
-        <li>
-          <a href="contact.html">Contact</a>
-        </li>
-
-      </ul>
-
-    </section>
-
-    <section class="footer-column footer-payment">
-
-      <h3>PAYMENT METHODS ACCEPTED</h3>
-
-      <div class="payment-image-wrap">
-
-        <img
-          src="final%20white.png"
-          alt="Square payments accepted: Visa, Mastercard, Discover and American Express"
-          class="payment-image"
-        >
-
-      </div>
-
-    </section>
-
-    <section class="footer-column footer-contact">
-
-      <h3>CONTACT</h3>
-
-      <p>
-        Have a question? We'd love to hear from you.
-      </p>
-
-      <p>
-        <a href="mailto:ravensscoops@gmail.com">
-          ✉ ravensscoops@gmail.com
-        </a>
-      </p>
-
-      <p>
-        <a
-          href="https://www.tiktok.com/@ravensscoops"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          ♪ TikTok: @ravensscoops
-        </a>
-      </p>
-
-    </section>
-
-  </div>
-
-  <div class="footer-bottom">
-
-    <div class="footer-ornament">
-      ◆ ✦ ◆ ✦ ◆
-    </div>
-
-    © 2026 Ravens Scoops. All Rights Reserved.
-
-  </div>
-
-</footer>
-
-<!-- JAVASCRIPT -->
-
-<script>
-
-/* CART HELPERS */
-
-function getCart() {
-
-  try {
-
-    return JSON.parse(
-      localStorage.getItem("ravensScoopsCart")
-    ) || [];
-
-  }
-
-  catch (error) {
-
-    return [];
-
-  }
-
-}
-
-function saveCart(cart) {
-
-  localStorage.setItem(
-    "ravensScoopsCart",
-    JSON.stringify(cart)
-  );
-
-}
-
-function itemIsInCart(id) {
-
-  const cart = getCart();
-
-  return cart.some(
-    item => item.id === id
-  );
-
-}
-
-function addItemToCart(item) {
-
-  const cart = getCart();
-
-  const alreadyInCart = cart.some(
-    cartItem => cartItem.id === item.id
-  );
-
-  if (!alreadyInCart) {
-
-    cart.push(item);
-    saveCart(cart);
-
-  }
-
-}
-
-/* WITCHY MYSTERY BALL BUNDLE */
-
-let witchyQuantity = 1;
-
-function openProduct() {
-
-  document.getElementById("productModal")
-    .style.display = "block";
-
-  updatePrice();
-
-}
-
-function closeProduct() {
-
-  document.getElementById("productModal")
-    .style.display = "none";
-
-}
-
-function getWitchySelection() {
-
-  const option =
-    document.getElementById("bundle").selectedOptions[0];
-
-  if (!option) return null;
-
-  const picks = Number(option.value);
-  const price = Number(option.dataset.price);
-  const stock = Number(option.dataset.stock);
-  const id = "witchy-" + picks;
-
-  const inCart = getCart()
-    .filter(item => item.id === id)
-    .reduce(
-      (sum, item) =>
-        sum + Math.max(0, Number(item.quantity) || 0),
-      0
-    );
-
-  return {
-    picks,
-    price,
-    stock,
-    id,
-    inCart,
-    remaining: Math.max(0, stock - inCart)
-  };
-
-}
-
-function updatePrice() {
-
-  witchyQuantity = 1;
-
-  updateWitchyCartButton();
-
-}
-
-function changeWitchyQuantity(change) {
-
-  const selection = getWitchySelection();
-
-  if (!selection || selection.remaining === 0) return;
-
-  witchyQuantity = Math.min(
-    selection.remaining,
-    Math.max(1, witchyQuantity + change)
-  );
-
-  updateWitchyCartButton();
-
-}
-
-function addWitchyToCart() {
-
-  const selection = getWitchySelection();
-
-  if (!selection || selection.remaining === 0) return;
-
-  const quantity = Math.min(
-    selection.remaining,
-    Math.max(1, witchyQuantity)
-  );
-
-  const cart = getCart();
-
-  const index = cart.findIndex(
-    item => item.id === selection.id
-  );
-
-  const item = {
-
-    id: selection.id,
-    name: "Witchy Mystery Ball Bundle",
-    variant: selection.picks + " Picks",
-    price: selection.price,
-    quantity: selection.inCart + quantity,
-    image: "coffin%20image.jpg"
-
-  };
-
-  if (index >= 0) {
-
-    cart[index] = item;
-
-  }
-
-  else {
-
-    cart.push(item);
-
-  }
-
-  saveCart(cart);
-
-  witchyQuantity = 1;
-
-  updateWitchyCartButton();
-
-}
-
-function updateWitchyCartButton() {
-
-  const selection = getWitchySelection();
-
-  if (!selection) return;
-
-  const button =
-    document.getElementById("addCartButton");
-
-  const message =
-    document.getElementById("cartMessage");
-
-  witchyQuantity = selection.remaining > 0
-    ? Math.min(
-        selection.remaining,
-        Math.max(1, witchyQuantity)
-      )
-    : 0;
-
-  document.getElementById("witchyQuantity")
-    .textContent = witchyQuantity;
-
-  document.getElementById("witchyMinus")
-    .disabled = witchyQuantity <= 1;
-
-  document.getElementById("witchyPlus")
-    .disabled = witchyQuantity >= selection.remaining;
-
-  document.getElementById("witchyAvailability")
-    .textContent = selection.stock === 0
-      ? "SOLD OUT"
-      : selection.remaining + " Available";
-
-  document.getElementById("total")
-    .textContent =
-      "$" + (selection.price * witchyQuantity).toFixed(2);
-
-  button.disabled = selection.remaining === 0;
-
-  button.textContent = selection.stock === 0
-    ? "SOLD OUT"
-    : selection.remaining === 0
-      ? "IN CART"
-      : "ADD TO CART";
-
-  if (selection.inCart > 0) {
-
-    message.innerHTML =
-      selection.inCart + " in your cart. " +
-      '<a href="checkout.html" style="color:#d99582;">View Cart</a>';
-
-  }
-
-  else {
-
-    message.textContent = "";
-
-  }
-
-}
-
-window.addEventListener("storage", function(event) {
-
-  if (
-    event.key === "ravensScoopsCart" ||
-    event.key === null
-  ) {
-
-    updateWitchyCartButton();
-
-  }
-
-});
-
-/* BLACK CAT BOX — SOLD OUT */
-
-function openCatProduct() {
-
-  document.getElementById("catProductModal")
-    .style.display = "block";
-
-  updateCatCartButton();
-
-}
-
-function closeCatProduct() {
-
-  document.getElementById("catProductModal")
-    .style.display = "none";
-
-}
-
-function addCatToCart() {
-
-  // Temporarily sold out.
-
-  updateCatCartButton();
-
-}
-
-function updateCatCartButton() {
-
-  const button =
-    document.getElementById("catAddCartButton");
-
-  const message =
-    document.getElementById("catCartMessage");
-
-  button.disabled = true;
-  button.textContent = "SOLD OUT";
-  message.textContent = "";
-
-}
-
-/* WITCHES AFTER DARK — SOLD OUT */
-
-function openAfterDarkProduct() {
-
-  document.getElementById("afterDarkModal")
-    .style.display = "block";
-
-  updateAfterDarkCartButton();
-
-}
-
-function closeAfterDarkProduct() {
-
-  document.getElementById("afterDarkModal")
-    .style.display = "none";
-
-}
-
-function addAfterDarkToCart() {
-
-  // Temporarily sold out.
-
-  updateAfterDarkCartButton();
-
-}
-
-function updateAfterDarkCartButton() {
-
-  const button =
-    document.getElementById("afterDarkAddCartButton");
-
-  const message =
-    document.getElementById("afterDarkCartMessage");
-
-  button.disabled = true;
-  button.textContent = "SOLD OUT";
-  message.textContent = "";
-
-}
-
-/* CLICK OUTSIDE TO CLOSE POPUPS */
-
-window.onclick = function(event) {
-
-  const witchyModal =
-    document.getElementById("productModal");
-
-  const catModal =
-    document.getElementById("catProductModal");
-
-  const afterDarkModal =
-    document.getElementById("afterDarkModal");
-
-  if (event.target === witchyModal) {
-
-    closeProduct();
-
-  }
-
-  if (event.target === catModal) {
-
-    closeCatProduct();
-
-  }
-
-  if (event.target === afterDarkModal) {
-
-    closeAfterDarkProduct();
-
-  }
-
-};
-
-</script>
-
-</body>
-</html>
+      When the sun goes down, the raven gets a little darker.
+      Witches After Dark is an adults-only curated mystery box
