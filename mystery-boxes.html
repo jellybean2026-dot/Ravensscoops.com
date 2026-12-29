@@ -7,8 +7,6 @@
 
 <script>
 
-/* CART FUNCTIONS */
-
 function getCart() {
   try {
     const saved = JSON.parse(localStorage.getItem("ravensScoopsCart"));
@@ -37,8 +35,6 @@ function addItemToCart(item) {
   }
 }
 
-/* OPEN AND CLOSE PRODUCT POPUP */
-
 function openProduct() {
   document.getElementById("productModal").style.display = "block";
   updatePrice();
@@ -47,8 +43,6 @@ function openProduct() {
 function closeProduct() {
   document.getElementById("productModal").style.display = "none";
 }
-
-/* WITCHY BUNDLE INVENTORY */
 
 let witchyQuantity = 1;
 
@@ -178,8 +172,6 @@ window.addEventListener("storage", function(event) {
   }
 });
 
-/* BLACK CAT BOX */
-
 function openCatProduct() {
   document.getElementById("catProductModal").style.display = "block";
   updateCatCartButton();
@@ -202,8 +194,6 @@ function updateCatCartButton() {
   message.textContent = "";
 }
 
-/* WITCHES AFTER DARK */
-
 function openAfterDarkProduct() {
   document.getElementById("afterDarkModal").style.display = "block";
   updateAfterDarkCartButton();
@@ -225,8 +215,6 @@ function updateAfterDarkCartButton() {
   button.textContent = "SOLD OUT";
   message.textContent = "";
 }
-
-/* CLICK OUTSIDE TO CLOSE */
 
 window.onclick = function(event) {
 
@@ -252,7 +240,9 @@ window.onclick = function(event) {
 
 <style>
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 html, body {
   margin: 0;
@@ -877,9 +867,13 @@ select {
 
 @media screen and (max-width: 700px) {
 
-  nav { padding: 20px 3px; }
+  nav {
+    padding: 20px 3px;
+  }
 
-  .nav-links { align-items: center; }
+  .nav-links {
+    align-items: center;
+  }
 
   .nav-link, .shop-button {
     display: inline-flex;
@@ -912,7 +906,9 @@ select {
     padding: 12px 14px;
   }
 
-  .nav-lace { width: 20%; }
+  .nav-lace {
+    width: 20%;
+  }
 
   .nav-center-shade {
     left: 6%;
@@ -925,11 +921,17 @@ select {
     bottom: 1px;
   }
 
-  .page-title { padding: 35px 15px 25px; }
+  .page-title {
+    padding: 35px 15px 25px;
+  }
 
-  .page-title h1 { font-size: 34px; }
+  .page-title h1 {
+    font-size: 34px;
+  }
 
-  .page-title p { font-size: 14px; }
+  .page-title p {
+    font-size: 14px;
+  }
 
   .products {
     width: 92%;
@@ -959,7 +961,9 @@ select {
     line-height: 1.4;
   }
 
-  .adult-card-warning { font-size: 10px; }
+  .adult-card-warning {
+    font-size: 10px;
+  }
 
   .price {
     font-size: 16px;
@@ -971,11 +975,17 @@ select {
     font-size: 11px;
   }
 
-  .modal-box { padding: 18px; }
+  .modal-box {
+    padding: 18px;
+  }
 
-  .modal-box h2 { font-size: 27px; }
+  .modal-box h2 {
+    font-size: 27px;
+  }
 
-  .modal-box .product-image { width: 100%; }
+  .modal-box .product-image {
+    width: 100%;
+  }
 
   .faq-notice {
     font-size: 12px;
@@ -995,9 +1005,13 @@ select {
     height: 62px;
   }
 
-  .payment-image { max-height: 62px; }
+  .payment-image {
+    max-height: 62px;
+  }
 
-  .footer-contact { grid-column: 1 / -1; }
+  .footer-contact {
+    grid-column: 1 / -1;
+  }
 
   .footer-lace {
     width: 45%;
@@ -1021,9 +1035,13 @@ select {
     padding: 22px 0 18px;
   }
 
-  .footer-payment { text-align: left; }
+  .footer-payment {
+    text-align: left;
+  }
 
-  .footer-payment h3 { text-align: left; }
+  .footer-payment h3 {
+    text-align: left;
+  }
 
   .payment-image-wrap {
     width: 175px;
@@ -1031,13 +1049,17 @@ select {
     margin: 0;
   }
 
-  .payment-image { max-height: 62px; }
+  .payment-image {
+    max-height: 62px;
+  }
 
-  .footer-contact { grid-column: auto; }
+  .footer-contact {
+    grid-column: auto;
+  }
 
 }
 
-/* DESKTOP VERTICAL POPUPS */
+/* COMPACT DESKTOP POPUPS */
 
 @media screen and (min-width: 701px) {
 
@@ -1092,13 +1114,21 @@ select {
     padding: 6px 10px;
   }
 
-  .modal-box label { margin: 9px 0 5px; }
+  .modal-box label {
+    margin: 9px 0 5px;
+  }
 
-  .modal-box select { padding: 8px 10px; }
+  .modal-box select {
+    padding: 8px 10px;
+  }
 
-  .modal-box .availability { margin-top: 7px; }
+  .modal-box .availability {
+    margin-top: 7px;
+  }
 
-  .modal-box .quantity { margin-top: 4px; }
+  .modal-box .quantity {
+    margin-top: 4px;
+  }
 
   .modal-box .quantity button {
     width: 32px;
@@ -1163,6 +1193,32 @@ select {
 
 }
 
+/* HIDE PUBLIC INVENTORY COUNT */
+
+#witchyAvailability {
+  display: none;
+}
+
+/* SMALLER FINAL SALE NOTICE */
+
+.modal-box .final-sale-notice {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.5;
+  margin: 12px 0 8px;
+}
+
+/* EXTRA SPACE BELOW WITCHY PRODUCT TITLE */
+
+@media screen and (min-width: 701px) {
+
+  #productModal .modal-box h2 {
+    margin-bottom: 14px;
+  }
+
+}
+
 </style>
 </head>
 
@@ -1208,8 +1264,11 @@ select {
 <main>
 
   <div class="page-title">
+
     <h1>Boxes</h1>
+
     <p>Choose your mystery experience and see what the raven scoops for you.</p>
+
   </div>
 
   <div class="products">
