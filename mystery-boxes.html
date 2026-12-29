@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,8 +12,7 @@
   box-sizing: border-box;
 }
 
-html,
-body {
+html, body {
   margin: 0;
   padding: 0;
   width: 100%;
@@ -30,32 +28,24 @@ body {
   flex-direction: column;
 }
 
-
-/* ==================================================
-   NAVIGATION
-================================================== */
+/* NAVIGATION */
 
 nav {
   position: relative;
   width: 100%;
   text-align: center;
   padding: 30px 10px;
-
-  background:
-    radial-gradient(
-      circle at center,
-      #55206f 0%,
-      #411456 48%,
-      #291033 100%
-    );
-
+  background: radial-gradient(
+    circle at center,
+    #55206f 0%,
+    #411456 48%,
+    #291033 100%
+  );
   border-top: 1px solid rgba(225,228,235,.20);
   border-bottom: 1px solid #bfc3cc;
-
   box-shadow:
     0 8px 25px rgba(0,0,0,.7),
     inset 0 1px 0 rgba(255,255,255,.06);
-
   overflow: visible;
   z-index: 20;
 }
@@ -67,20 +57,14 @@ nav::before {
   left: 10%;
   width: 80%;
   height: 1px;
-
-  background:
-    linear-gradient(
-      to right,
-      transparent,
-      rgba(255,255,255,.45),
-      transparent
-    );
-
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255,255,255,.45),
+    transparent
+  );
   z-index: 3;
 }
-
-
-/* NAV LACE */
 
 .nav-lace {
   position: absolute;
@@ -98,59 +82,48 @@ nav::before {
 
 .lace-left {
   left: 0;
-
-  -webkit-mask-image:
-    linear-gradient(
-      to right,
-      black 0%,
-      black 35%,
-      rgba(0,0,0,.95) 50%,
-      rgba(0,0,0,.7) 65%,
-      rgba(0,0,0,.3) 82%,
-      transparent 100%
-    );
-
-  mask-image:
-    linear-gradient(
-      to right,
-      black 0%,
-      black 35%,
-      rgba(0,0,0,.95) 50%,
-      rgba(0,0,0,.7) 65%,
-      rgba(0,0,0,.3) 82%,
-      transparent 100%
-    );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    black 0%,
+    black 35%,
+    rgba(0,0,0,.95) 50%,
+    rgba(0,0,0,.7) 65%,
+    rgba(0,0,0,.3) 82%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    black 0%,
+    black 35%,
+    rgba(0,0,0,.95) 50%,
+    rgba(0,0,0,.7) 65%,
+    rgba(0,0,0,.3) 82%,
+    transparent 100%
+  );
 }
 
 .lace-right {
   right: 0;
   transform: scaleX(-1);
-
-  -webkit-mask-image:
-    linear-gradient(
-      to right,
-      black 0%,
-      black 35%,
-      rgba(0,0,0,.95) 50%,
-      rgba(0,0,0,.7) 65%,
-      rgba(0,0,0,.3) 82%,
-      transparent 100%
-    );
-
-  mask-image:
-    linear-gradient(
-      to right,
-      black 0%,
-      black 35%,
-      rgba(0,0,0,.95) 50%,
-      rgba(0,0,0,.7) 65%,
-      rgba(0,0,0,.3) 82%,
-      transparent 100%
-    );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    black 0%,
+    black 35%,
+    rgba(0,0,0,.95) 50%,
+    rgba(0,0,0,.7) 65%,
+    rgba(0,0,0,.3) 82%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    black 0%,
+    black 35%,
+    rgba(0,0,0,.95) 50%,
+    rgba(0,0,0,.7) 65%,
+    rgba(0,0,0,.3) 82%,
+    transparent 100%
+  );
 }
-
-
-/* NAV CENTER SHADE */
 
 .nav-center-shade {
   position: absolute;
@@ -158,22 +131,16 @@ nav::before {
   left: 22%;
   width: 56%;
   height: 100%;
-
-  background:
-    radial-gradient(
-      ellipse at center,
-      rgba(31,7,41,.94) 0%,
-      rgba(31,7,41,.80) 48%,
-      rgba(31,7,41,.36) 72%,
-      transparent 100%
-    );
-
+  background: radial-gradient(
+    ellipse at center,
+    rgba(31,7,41,.94) 0%,
+    rgba(31,7,41,.80) 48%,
+    rgba(31,7,41,.36) 72%,
+    transparent 100%
+  );
   pointer-events: none;
   z-index: 2;
 }
-
-
-/* NAV LINKS */
 
 .nav-links {
   position: relative;
@@ -189,16 +156,11 @@ nav::before {
   color: #f5f1f7;
   text-decoration: none;
   font-family: Georgia, "Times New Roman", serif;
-
   font-size: 22px;
   font-weight: normal;
   letter-spacing: 1px;
-
   margin: 0 19px;
-
-  text-shadow:
-    0 1px 4px rgba(0,0,0,.95);
-
+  text-shadow: 0 1px 4px rgba(0,0,0,.95);
   background: none;
   border: none;
   padding: 0;
@@ -208,16 +170,12 @@ nav::before {
 .nav-link:hover,
 .shop-button:hover {
   color: #ffffff;
-
   text-shadow:
     0 0 8px rgba(220,205,255,.85),
     0 0 15px rgba(130,70,175,.6);
 }
 
-
-/* ==================================================
-   SHOP DROPDOWN
-================================================== */
+/* SHOP DROPDOWN */
 
 .shop-dropdown {
   position: relative;
@@ -279,9 +237,6 @@ nav::before {
   color: white;
 }
 
-
-/* NAV ORNAMENT */
-
 .nav-ornament {
   position: absolute;
   left: 50%;
@@ -295,20 +250,12 @@ nav::before {
   white-space: nowrap;
 }
 
-
-/* =========================
-   MAIN CONTENT
-========================= */
+/* MAIN CONTENT */
 
 main {
   flex: 1;
   width: 100%;
 }
-
-
-/* =========================
-   PAGE TITLE
-========================= */
 
 .page-title {
   text-align: center;
@@ -326,10 +273,7 @@ main {
   margin: 0;
 }
 
-
-/* =========================
-   PRODUCTS
-========================= */
+/* PRODUCTS */
 
 .products {
   width: 90%;
@@ -350,9 +294,7 @@ main {
   display: flex;
   flex-direction: column;
   min-width: 0;
-
-  box-shadow:
-    0 12px 30px rgba(0,0,0,.35);
+  box-shadow: 0 12px 30px rgba(0,0,0,.35);
 }
 
 .product-image {
@@ -404,10 +346,13 @@ main {
   background: #e1a08d;
 }
 
+.choose:disabled {
+  background: #514b55;
+  color: #ccc;
+  cursor: not-allowed;
+}
 
-/* =========================
-   MODALS
-========================= */
+/* MODALS */
 
 .modal {
   display: none;
@@ -446,10 +391,7 @@ main {
   line-height: 1.6;
 }
 
-
-/* =========================
-   FAQ NOTICE IN POPUPS
-========================= */
+/* FAQ NOTICE */
 
 .faq-notice {
   margin: 22px 0 18px;
@@ -473,7 +415,6 @@ main {
   color: #efb5a4;
 }
 
-
 /* BLACK CAT CHARITY */
 
 .colony-message {
@@ -490,17 +431,14 @@ main {
   color: #d99582;
 }
 
-
-/* 18+ WARNING */
+/* ADULT WARNING */
 
 .adult-warning {
-  background:
-    linear-gradient(
-      135deg,
-      rgba(88,25,62,.55),
-      rgba(41,13,50,.75)
-    );
-
+  background: linear-gradient(
+    135deg,
+    rgba(88,25,62,.55),
+    rgba(41,13,50,.75)
+  );
   border: 1px solid #b87488;
   border-radius: 12px;
   padding: 18px;
@@ -517,10 +455,7 @@ main {
   margin-bottom: 8px;
 }
 
-
-/* =========================
-   OPTIONS
-========================= */
+/* PRODUCT OPTIONS */
 
 label {
   display: block;
@@ -577,6 +512,19 @@ select {
   font-size: 15px;
 }
 
+/* FINAL SALE NOTICE */
+
+.final-sale-notice {
+  margin: 20px 0 0;
+  color: #d99582;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.final-sale-notice + .add-cart {
+  margin-top: 8px;
+}
 
 /* ADD TO CART */
 
@@ -584,14 +532,11 @@ select {
   width: 100%;
   padding: 15px;
   margin-top: 20px;
-
-  background:
-    linear-gradient(
-      135deg,
-      #8c55a7,
-      #5c2b76
-    );
-
+  background: linear-gradient(
+    135deg,
+    #8c55a7,
+    #5c2b76
+  );
   color: white;
   border: 1px solid rgba(220,220,230,.55);
   border-radius: 7px;
@@ -600,12 +545,11 @@ select {
 }
 
 .add-cart:hover {
-  background:
-    linear-gradient(
-      135deg,
-      #a36cc0,
-      #693685
-    );
+  background: linear-gradient(
+    135deg,
+    #a36cc0,
+    #693685
+  );
 }
 
 .add-cart:disabled {
@@ -621,28 +565,19 @@ select {
   min-height: 20px;
 }
 
-
-/* ==================================================
-   FOOTER
-================================================== */
+/* FOOTER */
 
 .site-footer {
   position: relative;
   width: 100%;
-
-  background:
-    radial-gradient(
-      ellipse at top center,
-      #351243 0%,
-      #1c0925 48%,
-      #0d0511 100%
-    );
-
+  background: radial-gradient(
+    ellipse at top center,
+    #351243 0%,
+    #1c0925 48%,
+    #0d0511 100%
+  );
   border-top: 1px solid #91809b;
-
-  box-shadow:
-    0 -8px 25px rgba(0,0,0,.5);
-
+  box-shadow: 0 -8px 25px rgba(0,0,0,.5);
   overflow: hidden;
   flex-shrink: 0;
 }
@@ -663,43 +598,23 @@ select {
 
 .footer-lace-left {
   left: 0;
-
-  -webkit-mask-image:
-    linear-gradient(
-      to right,
-      black,
-      rgba(0,0,0,.55),
-      transparent
-    );
-
-  mask-image:
-    linear-gradient(
-      to right,
-      black,
-      rgba(0,0,0,.55),
-      transparent
-    );
+  -webkit-mask-image: linear-gradient(
+    to right, black, rgba(0,0,0,.55), transparent
+  );
+  mask-image: linear-gradient(
+    to right, black, rgba(0,0,0,.55), transparent
+  );
 }
 
 .footer-lace-right {
   right: 0;
   transform: scaleX(-1);
-
-  -webkit-mask-image:
-    linear-gradient(
-      to right,
-      black,
-      rgba(0,0,0,.55),
-      transparent
-    );
-
-  mask-image:
-    linear-gradient(
-      to right,
-      black,
-      rgba(0,0,0,.55),
-      transparent
-    );
+  -webkit-mask-image: linear-gradient(
+    to right, black, rgba(0,0,0,.55), transparent
+  );
+  mask-image: linear-gradient(
+    to right, black, rgba(0,0,0,.55), transparent
+  );
 }
 
 .footer-inner {
@@ -709,12 +624,8 @@ select {
   max-width: 1100px;
   margin: 0 auto;
   padding: 20px 0 16px;
-
   display: grid;
-
-  grid-template-columns:
-    .8fr 1.3fr 1.2fr;
-
+  grid-template-columns: .8fr 1.3fr 1.2fr;
   gap: 55px;
   align-items: start;
 }
@@ -742,15 +653,12 @@ select {
   color: #c9c0cd;
   text-decoration: none;
   font-size: 13px;
-  transition:
-    color .2s ease,
-    text-shadow .2s ease;
+  transition: color .2s ease, text-shadow .2s ease;
 }
 
 .footer-column a:hover {
   color: #fff;
-  text-shadow:
-    0 0 8px rgba(200,170,220,.55);
+  text-shadow: 0 0 8px rgba(200,170,220,.55);
 }
 
 .footer-payment {
@@ -812,10 +720,7 @@ select {
   opacity: .75;
 }
 
-
-/* ==================================================
-   TABLET / MOBILE
-================================================== */
+/* TABLET AND MOBILE */
 
 @media screen and (max-width: 700px) {
 
@@ -874,9 +779,6 @@ select {
     bottom: 1px;
   }
 
-
-  /* PRODUCTS */
-
   .page-title {
     padding: 35px 15px 25px;
   }
@@ -893,9 +795,7 @@ select {
     width: 92%;
     max-width: 340px;
     gap: 8px;
-
-    grid-template-columns:
-      repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .product {
@@ -951,16 +851,10 @@ select {
     margin: 18px 0 14px;
   }
 
-
-  /* FOOTER */
-
   .footer-inner {
     width: 88%;
     padding: 22px 0 18px;
-
-    grid-template-columns:
-      1fr 1fr;
-
+    grid-template-columns: 1fr 1fr;
     gap: 25px;
   }
 
@@ -974,21 +868,16 @@ select {
   }
 
   .footer-contact {
-    grid-column:
-      1 / -1;
+    grid-column: 1 / -1;
   }
 
   .footer-lace {
     width: 45%;
     opacity: .20;
   }
-
 }
 
-
-/* ==================================================
-   SMALL PHONES
-================================================== */
+/* SMALL PHONES */
 
 @media screen and (max-width: 450px) {
 
@@ -1025,20 +914,14 @@ select {
   .footer-contact {
     grid-column: auto;
   }
-
 }
 
 </style>
-
 </head>
-
 
 <body>
 
-
-<!-- ==================================================
-     NAVIGATION
-================================================== -->
+<!-- NAVIGATION -->
 
 <nav>
 
@@ -1056,79 +939,35 @@ select {
 
   <span class="nav-center-shade"></span>
 
-
   <div class="nav-links">
 
-    <a
-      href="index.html"
-      class="nav-link"
-    >
+    <a href="index.html" class="nav-link">
       Home
     </a>
 
-
     <div class="shop-dropdown">
 
-      <button
-        class="shop-button"
-        type="button"
-      >
+      <button class="shop-button" type="button">
         Shop ▾
       </button>
 
-
       <div class="shop-menu">
 
-        <a href="boxes.html">
-          All Products
-        </a>
-
-        <a href="mystery-boxes.html">
-          Mystery Boxes
-        </a>
-
-        <a href="candles.html">
-          Candles
-        </a>
-
-        <a href="books.html">
-          Books
-        </a>
-
-        <a href="body-care.html">
-          Body Care
-        </a>
+        <a href="boxes.html">All Products</a>
+        <a href="mystery-boxes.html">Mystery Boxes</a>
+        <a href="candles.html">Candles</a>
+        <a href="books.html">Books</a>
+        <a href="body-care.html">Body Care</a>
 
       </div>
 
     </div>
 
-
-    <a
-      href="faq.html"
-      class="nav-link"
-    >
-      FAQ
-    </a>
-
-
-    <a
-      href="contact.html"
-      class="nav-link"
-    >
-      Contact
-    </a>
-
-
-    <a
-      href="checkout.html"
-      class="nav-link"
-    >
-      Checkout
-    </a>
+    <a href="faq.html" class="nav-link">FAQ</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="checkout.html" class="nav-link">Checkout</a>
 
   </div>
-
 
   <span class="nav-ornament">
     ◆ ✦ ◆ ✦ ◆
@@ -1136,162 +975,134 @@ select {
 
 </nav>
 
-
-<!-- =========================
-     MAIN CONTENT
-========================= -->
+<!-- PRODUCT LISTINGS -->
 
 <main>
 
+  <div class="page-title">
 
-<div class="page-title">
+    <h1>Boxes</h1>
 
-  <h1>
-    Boxes
-  </h1>
-
-  <p>
-    Choose your mystery experience and see what the raven scoops for you.
-  </p>
-
-</div>
-
-
-<!-- =========================
-     PRODUCTS
-========================= -->
-
-<div class="products">
-
-
-  <!-- WITCHY -->
-
-  <div class="product">
-
-    <img
-      src="coffin%20image.jpg"
-      alt="Witchy Mystery Ball Bundle"
-      class="product-image"
-    >
-
-    <h2>
-      Witchy Mystery Ball Bundle
-    </h2>
-
-    <p class="description">
-      Let the raven choose! Each mystery ball is hand-picked
-      with a surprise item ranging from witchy and weird to
-      macabre, cute, and sometimes wonderfully campy.
+    <p>
+      Choose your mystery experience and see what the raven scoops for you.
     </p>
-
-    <div class="price">
-      From $36.00
-    </div>
-
-    <button
-      class="choose"
-      onclick="openProduct()"
-    >
-      CHOOSE OPTIONS
-    </button>
 
   </div>
 
+  <div class="products">
 
-  <!-- BLACK CAT -->
+    <!-- WITCHY MYSTERY BALL BUNDLE -->
 
-  <div class="product">
+    <div class="product">
 
-    <img
-      src="Screenshot%202026-10-04%20120916.png"
-      alt="Black Cat Box"
-      class="product-image"
-    >
+      <img
+        src="coffin%20image.jpg"
+        alt="Witchy Mystery Ball Bundle"
+        class="product-image"
+      >
 
-    <h2>
-      Black Cat Box
-    </h2>
+      <h2>Witchy Mystery Ball Bundle</h2>
 
-    <p class="description">
-      A specially curated mystery box for cat lovers!
-      Each Black Cat Box contains 6 hand-picked cat-themed
-      items with a mix of cute, quirky, spooky, and fun
-      feline finds.
-    </p>
+      <p class="description">
+        Let the raven choose! Each mystery ball is hand-picked
+        with a surprise item ranging from witchy and weird to
+        macabre, cute, and sometimes wonderfully campy.
+      </p>
 
-    <div class="price">
-      6 Items — $36.00
+      <div class="price">
+        From $36.00
+      </div>
+
+      <button
+        class="choose"
+        onclick="openProduct()"
+      >
+        CHOOSE OPTIONS
+      </button>
+
     </div>
 
-    <button
-      class="choose"
-      onclick="openCatProduct()"
-    >
-      CHOOSE OPTIONS
-    </button>
+    <!-- BLACK CAT BOX -->
 
-  </div>
+    <div class="product">
 
+      <img
+        src="Screenshot%202026-10-04%20120916.png"
+        alt="Black Cat Box"
+        class="product-image"
+      >
 
-  <!-- WITCHES AFTER DARK -->
+      <h2>Black Cat Box</h2>
 
-  <div class="product">
+      <p class="description">
+        A specially curated mystery box for cat lovers!
+        Each Black Cat Box contains 6 hand-picked cat-themed
+        items with a mix of cute, quirky, spooky, and fun
+        feline finds.
+      </p>
 
-    <img
-      src="Screenshot%202026-10-04%20132612.png"
-      alt="Witches After Dark"
-      class="product-image"
-    >
+      <div class="price">
+        6 Items — $36.00
+      </div>
 
-    <h2>
-      Witches After Dark
-    </h2>
+      <button
+        class="choose"
+        onclick="openCatProduct()"
+        disabled
+      >
+        SOLD OUT
+      </button>
 
-    <p class="description">
-      An adults-only curated mystery box with darker,
-      bolder, and more mature surprises. Each box contains
-      6 hand-picked items, individually curated while
-      keeping the contents a mystery.
-    </p>
-
-    <p class="adult-card-warning">
-      18+ ONLY • Mature Content
-    </p>
-
-    <div class="price">
-      6 Items — $36.00
     </div>
 
-    <button
-      class="choose"
-      onclick="openAfterDarkProduct()"
-    >
-      CHOOSE OPTIONS
-    </button>
+    <!-- WITCHES AFTER DARK -->
+
+    <div class="product">
+
+      <img
+        src="Screenshot%202026-10-04%20132612.png"
+        alt="Witches After Dark"
+        class="product-image"
+      >
+
+      <h2>Witches After Dark</h2>
+
+      <p class="description">
+        An adults-only curated mystery box with darker,
+        bolder, and more mature surprises. Each box contains
+        6 hand-picked items, individually curated while
+        keeping the contents a mystery.
+      </p>
+
+      <p class="adult-card-warning">
+        18+ ONLY • Mature Content
+      </p>
+
+      <div class="price">
+        6 Items — $36.00
+      </div>
+
+      <button
+        class="choose"
+        onclick="openAfterDarkProduct()"
+        disabled
+      >
+        SOLD OUT
+      </button>
+
+    </div>
 
   </div>
-
-
-</div>
 
 </main>
 
+<!-- WITCHY MYSTERY BALL BUNDLE POPUP -->
 
-<!-- =========================
-     WITCHY POPUP
-========================= -->
-
-<div
-  id="productModal"
-  class="modal"
->
+<div id="productModal" class="modal">
 
   <div class="modal-box">
 
-    <span
-      class="close"
-      onclick="closeProduct()"
-    >
+    <span class="close" onclick="closeProduct()">
       &times;
     </span>
 
@@ -1301,9 +1112,7 @@ select {
       class="product-image"
     >
 
-    <h2>
-      Witchy Mystery Ball Bundle
-    </h2>
+    <h2>Witchy Mystery Ball Bundle</h2>
 
     <p class="full-description">
 
@@ -1324,89 +1133,79 @@ select {
 
     </p>
 
-
-    <!-- FAQ NOTICE -->
-
     <div class="faq-notice">
       Please read all
       <a href="faq.html">FAQs</a>
       before ordering.
     </div>
 
-
     <label for="bundle">
       Number of Picks
     </label>
 
-    <select
-      id="bundle"
-      onchange="updatePrice()"
-    >
+    <select id="bundle" onchange="updatePrice()">
 
-      <option value="36">
+      <option value="6" data-price="36" data-stock="2">
         6 Picks — $36.00
       </option>
 
-      <option
-        value="66"
-        disabled
-      >
-        12 Picks — $66.00 — SOLD OUT
+      <option value="12" data-price="66" data-stock="2">
+        12 Picks — $66.00
       </option>
 
-      <option
-        value="96"
-        disabled
-      >
-        18 Picks — $96.00 — SOLD OUT
+      <option value="17" data-price="96" data-stock="2">
+        17 Picks — $96.00
       </option>
 
-      <option
-        value="120"
-        disabled
-      >
-        24 Picks — $120.00 — SOLD OUT
+      <option value="22" data-price="120" data-stock="2">
+        22 Picks — $120.00
       </option>
 
     </select>
 
-
-    <div class="availability">
-      1 Available
+    <div
+      id="witchyAvailability"
+      class="availability"
+      aria-live="polite"
+    >
+      2 Available
     </div>
 
-
-    <label>
-      Quantity
-    </label>
+    <label>Quantity</label>
 
     <div class="quantity">
 
-      <button disabled>
+      <button
+        id="witchyMinus"
+        type="button"
+        aria-label="Decrease quantity"
+        onclick="changeWitchyQuantity(-1)"
+        disabled
+      >
         −
       </button>
 
-      <span>
-        1
-      </span>
+      <span id="witchyQuantity">1</span>
 
-      <button disabled>
+      <button
+        id="witchyPlus"
+        type="button"
+        aria-label="Increase quantity"
+        onclick="changeWitchyQuantity(1)"
+      >
         +
       </button>
 
     </div>
 
-
     <div class="total">
-
       Total:
-
-      <span id="total">
-        $36.00
-      </span>
-
+      <span id="total">$36.00</span>
     </div>
 
+    <p class="final-sale-notice">
+      FINAL SALE — NO RETURNS OR REFUNDS
+    </p>
 
     <button
       id="addCartButton"
@@ -1416,31 +1215,19 @@ select {
       ADD TO CART
     </button>
 
-    <div
-      id="cartMessage"
-      class="cart-message"
-    ></div>
+    <div id="cartMessage" class="cart-message"></div>
 
   </div>
 
 </div>
 
+<!-- BLACK CAT BOX POPUP -->
 
-<!-- =========================
-     BLACK CAT POPUP
-========================= -->
-
-<div
-  id="catProductModal"
-  class="modal"
->
+<div id="catProductModal" class="modal">
 
   <div class="modal-box">
 
-    <span
-      class="close"
-      onclick="closeCatProduct()"
-    >
+    <span class="close" onclick="closeCatProduct()">
       &times;
     </span>
 
@@ -1450,9 +1237,7 @@ select {
       class="product-image"
     >
 
-    <h2>
-      Black Cat Box
-    </h2>
+    <h2>Black Cat Box</h2>
 
     <p class="full-description">
 
@@ -1478,7 +1263,6 @@ select {
 
     </p>
 
-
     <div class="colony-message">
 
       <strong>
@@ -1494,21 +1278,15 @@ select {
 
     </div>
 
-
-    <!-- FAQ NOTICE -->
-
     <div class="faq-notice">
       Please read all
       <a href="faq.html">FAQs</a>
       before ordering.
     </div>
 
+    <label for="catBundle">Box</label>
 
-    <label for="catBundle">
-      Box
-    </label>
-
-    <select id="catBundle">
+    <select id="catBundle" disabled>
 
       <option value="36">
         6 Items — $36.00
@@ -1517,72 +1295,49 @@ select {
     </select>
 
     <div class="availability">
-      1 Available
+      SOLD OUT
     </div>
 
-    <label>
-      Quantity
-    </label>
+    <label>Quantity</label>
 
     <div class="quantity">
 
-      <button disabled>
-        −
-      </button>
-
-      <span>
-        1
-      </span>
-
-      <button disabled>
-        +
-      </button>
+      <button disabled>−</button>
+      <span>1</span>
+      <button disabled>+</button>
 
     </div>
 
     <div class="total">
-
-      Total:
-
-      <span>
-        $36.00
-      </span>
-
+      Total: <span>$36.00</span>
     </div>
+
+    <p class="final-sale-notice">
+      FINAL SALE — NO RETURNS OR REFUNDS
+    </p>
 
     <button
       id="catAddCartButton"
       class="add-cart"
       onclick="addCatToCart()"
+      disabled
     >
-      ADD TO CART
+      SOLD OUT
     </button>
 
-    <div
-      id="catCartMessage"
-      class="cart-message"
-    ></div>
+    <div id="catCartMessage" class="cart-message"></div>
 
   </div>
 
 </div>
 
+<!-- WITCHES AFTER DARK POPUP -->
 
-<!-- =========================
-     WITCHES AFTER DARK POPUP
-========================= -->
-
-<div
-  id="afterDarkModal"
-  class="modal"
->
+<div id="afterDarkModal" class="modal">
 
   <div class="modal-box">
 
-    <span
-      class="close"
-      onclick="closeAfterDarkProduct()"
-    >
+    <span class="close" onclick="closeAfterDarkProduct()">
       &times;
     </span>
 
@@ -1592,10 +1347,7 @@ select {
       class="product-image"
     >
 
-    <h2>
-      Witches After Dark
-    </h2>
-
+    <h2>Witches After Dark</h2>
 
     <div class="adult-warning">
 
@@ -1610,7 +1362,6 @@ select {
       mystery boxes.
 
     </div>
-
 
     <p class="full-description">
 
@@ -1627,21 +1378,15 @@ select {
 
     </p>
 
-
-    <!-- FAQ NOTICE -->
-
     <div class="faq-notice">
       Please read all
       <a href="faq.html">FAQs</a>
       before ordering.
     </div>
 
+    <label for="afterDarkBundle">Box</label>
 
-    <label for="afterDarkBundle">
-      Box
-    </label>
-
-    <select id="afterDarkBundle">
+    <select id="afterDarkBundle" disabled>
 
       <option value="36">
         6 Items — $36.00
@@ -1650,60 +1395,43 @@ select {
     </select>
 
     <div class="availability">
-      1 Available
+      SOLD OUT
     </div>
 
-    <label>
-      Quantity
-    </label>
+    <label>Quantity</label>
 
     <div class="quantity">
 
-      <button disabled>
-        −
-      </button>
-
-      <span>
-        1
-      </span>
-
-      <button disabled>
-        +
-      </button>
+      <button disabled>−</button>
+      <span>1</span>
+      <button disabled>+</button>
 
     </div>
 
     <div class="total">
-
-      Total:
-
-      <span>
-        $36.00
-      </span>
-
+      Total: <span>$36.00</span>
     </div>
+
+    <p class="final-sale-notice">
+      FINAL SALE — NO RETURNS OR REFUNDS
+    </p>
 
     <button
       id="afterDarkAddCartButton"
       class="add-cart"
       onclick="addAfterDarkToCart()"
+      disabled
     >
-      ADD TO CART
+      SOLD OUT
     </button>
 
-    <div
-      id="afterDarkCartMessage"
-      class="cart-message"
-    ></div>
+    <div id="afterDarkCartMessage" class="cart-message"></div>
 
   </div>
 
 </div>
 
-
-<!-- ==================================================
-     FOOTER
-================================================== -->
+<!-- FOOTER -->
 
 <footer class="site-footer">
 
@@ -1719,50 +1447,33 @@ select {
     alt=""
   >
 
-
   <div class="footer-inner">
-
-
-    <!-- QUICK LINKS -->
 
     <section class="footer-column">
 
-      <h3>
-        QUICK LINKS
-      </h3>
+      <h3>QUICK LINKS</h3>
 
       <ul>
 
         <li>
-          <a href="about.html">
-            About Us
-          </a>
+          <a href="about.html">About Us</a>
         </li>
 
         <li>
-          <a href="faq.html">
-            FAQ
-          </a>
+          <a href="faq.html">FAQ</a>
         </li>
 
         <li>
-          <a href="contact.html">
-            Contact
-          </a>
+          <a href="contact.html">Contact</a>
         </li>
 
       </ul>
 
     </section>
 
-
-    <!-- PAYMENT METHODS -->
-
     <section class="footer-column footer-payment">
 
-      <h3>
-        PAYMENT METHODS ACCEPTED
-      </h3>
+      <h3>PAYMENT METHODS ACCEPTED</h3>
 
       <div class="payment-image-wrap">
 
@@ -1776,14 +1487,9 @@ select {
 
     </section>
 
-
-    <!-- CONTACT -->
-
     <section class="footer-column footer-contact">
 
-      <h3>
-        CONTACT
-      </h3>
+      <h3>CONTACT</h3>
 
       <p>
         Have a question? We'd love to hear from you.
@@ -1807,9 +1513,7 @@ select {
 
     </section>
 
-
   </div>
-
 
   <div class="footer-bottom">
 
@@ -1821,141 +1525,177 @@ select {
 
   </div>
 
-
 </footer>
 
-
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 
-
-/* =========================
-   CART HELPERS
-========================= */
+/* CART HELPERS */
 
 function getCart() {
-
   try {
-
     return JSON.parse(
       localStorage.getItem("ravensScoopsCart")
     ) || [];
-
   }
-
   catch (error) {
-
     return [];
-
   }
-
 }
 
-
 function saveCart(cart) {
-
   localStorage.setItem(
     "ravensScoopsCart",
     JSON.stringify(cart)
   );
-
 }
 
-
 function itemIsInCart(id) {
-
   const cart = getCart();
 
   return cart.some(
     item => item.id === id
   );
-
 }
-
 
 function addItemToCart(item) {
 
   const cart = getCart();
 
-  const alreadyInCart =
-    cart.some(
-      cartItem => cartItem.id === item.id
-    );
+  const alreadyInCart = cart.some(
+    cartItem => cartItem.id === item.id
+  );
 
   if (!alreadyInCart) {
-
     cart.push(item);
-
     saveCart(cart);
-
   }
 
 }
 
+/* WITCHY MYSTERY BALL BUNDLE */
 
-/* =========================
-   WITCHY
-========================= */
+let witchyQuantity = 1;
 
 function openProduct() {
 
-  document
-    .getElementById("productModal")
+  document.getElementById("productModal")
     .style.display = "block";
 
-  updateWitchyCartButton();
+  updatePrice();
 
 }
 
-
 function closeProduct() {
 
-  document
-    .getElementById("productModal")
+  document.getElementById("productModal")
     .style.display = "none";
 
 }
 
+function getWitchySelection() {
 
-function updatePrice() {
+  const option =
+    document.getElementById("bundle").selectedOptions[0];
 
-  document
-    .getElementById("total")
-    .textContent = "$36.00";
+  if (!option) return null;
+
+  const picks = Number(option.value);
+  const price = Number(option.dataset.price);
+  const stock = Number(option.dataset.stock);
+  const id = "witchy-" + picks;
+
+  const inCart = getCart()
+    .filter(item => item.id === id)
+    .reduce(
+      (sum, item) =>
+        sum + Math.max(0, Number(item.quantity) || 0),
+      0
+    );
+
+  return {
+    picks,
+    price,
+    stock,
+    id,
+    inCart,
+    remaining: Math.max(0, stock - inCart)
+  };
 
 }
 
+function updatePrice() {
 
-function addWitchyToCart() {
-
-  const item = {
-
-    id: "witchy-6",
-
-    name: "Witchy Mystery Ball Bundle",
-
-    variant: "6 Picks",
-
-    price: 36,
-
-    quantity: 1,
-
-    image: "coffin%20image.jpg"
-
-  };
-
-
-  addItemToCart(item);
+  witchyQuantity = 1;
 
   updateWitchyCartButton();
 
 }
 
+function changeWitchyQuantity(change) {
+
+  const selection = getWitchySelection();
+
+  if (!selection || selection.remaining === 0) return;
+
+  witchyQuantity = Math.min(
+    selection.remaining,
+    Math.max(1, witchyQuantity + change)
+  );
+
+  updateWitchyCartButton();
+
+}
+
+function addWitchyToCart() {
+
+  const selection = getWitchySelection();
+
+  if (!selection || selection.remaining === 0) return;
+
+  const quantity = Math.min(
+    selection.remaining,
+    Math.max(1, witchyQuantity)
+  );
+
+  const cart = getCart();
+
+  const index = cart.findIndex(
+    item => item.id === selection.id
+  );
+
+  const item = {
+
+    id: selection.id,
+    name: "Witchy Mystery Ball Bundle",
+    variant: selection.picks + " Picks",
+    price: selection.price,
+    quantity: selection.inCart + quantity,
+    image: "coffin%20image.jpg"
+
+  };
+
+  if (index >= 0) {
+    cart[index] = item;
+  }
+  else {
+    cart.push(item);
+  }
+
+  saveCart(cart);
+
+  witchyQuantity = 1;
+
+  updateWitchyCartButton();
+
+}
 
 function updateWitchyCartButton() {
+
+  const selection = getWitchySelection();
+
+  if (!selection) return;
 
   const button =
     document.getElementById("addCartButton");
@@ -1963,26 +1703,47 @@ function updateWitchyCartButton() {
   const message =
     document.getElementById("cartMessage");
 
+  witchyQuantity = selection.remaining > 0
+    ? Math.min(
+        selection.remaining,
+        Math.max(1, witchyQuantity)
+      )
+    : 0;
 
-  if (itemIsInCart("witchy-6")) {
+  document.getElementById("witchyQuantity")
+    .textContent = witchyQuantity;
 
-    button.disabled = true;
+  document.getElementById("witchyMinus")
+    .disabled = witchyQuantity <= 1;
 
-    button.textContent =
-      "IN CART";
+  document.getElementById("witchyPlus")
+    .disabled = witchyQuantity >= selection.remaining;
+
+  document.getElementById("witchyAvailability")
+    .textContent = selection.stock === 0
+      ? "SOLD OUT"
+      : selection.remaining + " Available";
+
+  document.getElementById("total")
+    .textContent =
+      "$" + (selection.price * witchyQuantity).toFixed(2);
+
+  button.disabled = selection.remaining === 0;
+
+  button.textContent = selection.stock === 0
+    ? "SOLD OUT"
+    : selection.remaining === 0
+      ? "IN CART"
+      : "ADD TO CART";
+
+  if (selection.inCart > 0) {
 
     message.innerHTML =
-      'This is the only one available. ' +
+      selection.inCart + " in your cart. " +
       '<a href="checkout.html" style="color:#d99582;">View Cart</a>';
 
   }
-
   else {
-
-    button.disabled = false;
-
-    button.textContent =
-      "ADD TO CART";
 
     message.textContent = "";
 
@@ -1990,57 +1751,42 @@ function updateWitchyCartButton() {
 
 }
 
+window.addEventListener("storage", function(event) {
 
-/* =========================
-   BLACK CAT
-========================= */
+  if (
+    event.key === "ravensScoopsCart" ||
+    event.key === null
+  ) {
+    updateWitchyCartButton();
+  }
+
+});
+
+/* BLACK CAT BOX — SOLD OUT */
 
 function openCatProduct() {
 
-  document
-    .getElementById("catProductModal")
+  document.getElementById("catProductModal")
     .style.display = "block";
 
   updateCatCartButton();
 
 }
 
-
 function closeCatProduct() {
 
-  document
-    .getElementById("catProductModal")
+  document.getElementById("catProductModal")
     .style.display = "none";
 
 }
 
-
 function addCatToCart() {
 
-  const item = {
-
-    id: "black-cat-box",
-
-    name: "Black Cat Box",
-
-    variant: "6 Items",
-
-    price: 36,
-
-    quantity: 1,
-
-    image:
-      "Screenshot%202026-10-04%20120916.png"
-
-  };
-
-
-  addItemToCart(item);
+  // Temporarily sold out.
 
   updateCatCartButton();
 
 }
-
 
 function updateCatCartButton() {
 
@@ -2050,84 +1796,37 @@ function updateCatCartButton() {
   const message =
     document.getElementById("catCartMessage");
 
-
-  if (itemIsInCart("black-cat-box")) {
-
-    button.disabled = true;
-
-    button.textContent =
-      "IN CART";
-
-    message.innerHTML =
-      'This is the only one available. ' +
-      '<a href="checkout.html" style="color:#d99582;">View Cart</a>';
-
-  }
-
-  else {
-
-    button.disabled = false;
-
-    button.textContent =
-      "ADD TO CART";
-
-    message.textContent = "";
-
-  }
+  button.disabled = true;
+  button.textContent = "SOLD OUT";
+  message.textContent = "";
 
 }
 
-
-/* =========================
-   WITCHES AFTER DARK
-========================= */
+/* WITCHES AFTER DARK — SOLD OUT */
 
 function openAfterDarkProduct() {
 
-  document
-    .getElementById("afterDarkModal")
+  document.getElementById("afterDarkModal")
     .style.display = "block";
 
   updateAfterDarkCartButton();
 
 }
 
-
 function closeAfterDarkProduct() {
 
-  document
-    .getElementById("afterDarkModal")
+  document.getElementById("afterDarkModal")
     .style.display = "none";
 
 }
 
-
 function addAfterDarkToCart() {
 
-  const item = {
-
-    id: "witches-after-dark",
-
-    name: "Witches After Dark",
-
-    variant: "6 Items",
-
-    price: 36,
-
-    quantity: 1,
-
-    image:
-      "Screenshot%202026-10-04%20132612.png"
-
-  };
-
-
-  addItemToCart(item);
+  // Temporarily sold out.
 
   updateAfterDarkCartButton();
 
 }
-
 
 function updateAfterDarkCartButton() {
 
@@ -2137,37 +1836,13 @@ function updateAfterDarkCartButton() {
   const message =
     document.getElementById("afterDarkCartMessage");
 
-
-  if (itemIsInCart("witches-after-dark")) {
-
-    button.disabled = true;
-
-    button.textContent =
-      "IN CART";
-
-    message.innerHTML =
-      'This is the only one available. ' +
-      '<a href="checkout.html" style="color:#d99582;">View Cart</a>';
-
-  }
-
-  else {
-
-    button.disabled = false;
-
-    button.textContent =
-      "ADD TO CART";
-
-    message.textContent = "";
-
-  }
+  button.disabled = true;
+  button.textContent = "SOLD OUT";
+  message.textContent = "";
 
 }
 
-
-/* =========================
-   CLICK OUTSIDE TO CLOSE
-========================= */
+/* CLICK OUTSIDE TO CLOSE POPUPS */
 
 window.onclick = function(event) {
 
@@ -2180,16 +1855,13 @@ window.onclick = function(event) {
   const afterDarkModal =
     document.getElementById("afterDarkModal");
 
-
   if (event.target === witchyModal) {
     closeProduct();
   }
 
-
   if (event.target === catModal) {
     closeCatProduct();
   }
-
 
   if (event.target === afterDarkModal) {
     closeAfterDarkProduct();
@@ -2197,10 +1869,7 @@ window.onclick = function(event) {
 
 };
 
-
 </script>
 
-
 </body>
-
 </html>
