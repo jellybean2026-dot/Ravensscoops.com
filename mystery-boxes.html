@@ -172,6 +172,8 @@ window.addEventListener("storage", function(event) {
   }
 });
 
+/* BLACK CAT BOX */
+
 function openCatProduct() {
   document.getElementById("catProductModal").style.display = "block";
   updateCatCartButton();
@@ -194,6 +196,8 @@ function updateCatCartButton() {
   message.textContent = "";
 }
 
+/* WITCHES AFTER DARK */
+
 function openAfterDarkProduct() {
   document.getElementById("afterDarkModal").style.display = "block";
   updateAfterDarkCartButton();
@@ -215,6 +219,8 @@ function updateAfterDarkCartButton() {
   button.textContent = "SOLD OUT";
   message.textContent = "";
 }
+
+/* CLOSE POPUPS */
 
 window.onclick = function(event) {
 
@@ -589,6 +595,8 @@ main {
   color: #efb5a4;
 }
 
+/* BLACK CAT CHARITY */
+
 .colony-message {
   background: #17101d;
   border: 1px solid #716478;
@@ -602,6 +610,8 @@ main {
 .colony-message strong {
   color: #d99582;
 }
+
+/* ADULT WARNING */
 
 .adult-warning {
   background: linear-gradient(135deg, rgba(88,25,62,.55), rgba(41,13,50,.75));
@@ -1173,6 +1183,8 @@ select {
 
 }
 
+/* SHORT DESKTOP WINDOWS */
+
 @media screen and (min-width: 701px) and (max-height: 650px) {
 
   .modal-box {
@@ -1193,7 +1205,7 @@ select {
 
 }
 
-/* HIDE PUBLIC INVENTORY COUNT */
+/* HIDE PUBLIC INVENTORY COUNTS */
 
 #witchyAvailability {
   display: none;
@@ -1209,12 +1221,24 @@ select {
   margin: 12px 0 8px;
 }
 
-/* EXTRA SPACE BELOW WITCHY PRODUCT TITLE */
+/* UPDATED DESKTOP POPUP SPACING */
 
 @media screen and (min-width: 701px) {
 
   #productModal .modal-box h2 {
     margin-bottom: 14px;
+  }
+
+  #productModal .full-description br + br {
+    display: none;
+  }
+
+  #productModal #witchyAvailability + label {
+    margin-top: 18px;
+  }
+
+  #productModal .final-sale-notice {
+    margin-top: 3px;
   }
 
 }
