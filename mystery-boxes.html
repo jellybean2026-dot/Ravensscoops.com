@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -352,7 +353,7 @@ main {
   cursor: not-allowed;
 }
 
-/* MODALS */
+/* PRODUCT POPUPS */
 
 .modal {
   display: none;
@@ -916,6 +917,86 @@ select {
   }
 }
 
+/* COMPACT DESKTOP PRODUCT POPUPS */
+
+@media screen and (min-width: 701px) {
+
+  .modal {
+    padding: 18px;
+  }
+
+  .modal-box {
+    position: relative;
+    max-width: 540px;
+    max-height: calc(100vh - 36px);
+    overflow-y: auto;
+    padding: 18px 24px;
+  }
+
+  .modal-box .close {
+    position: absolute;
+    right: 16px;
+    top: 8px;
+    float: none;
+    line-height: 1;
+    font-size: 30px;
+  }
+
+  .modal-box .product-image {
+    width: 100%;
+    max-width: 230px;
+    margin: 0 auto;
+  }
+
+  .modal-box h2 {
+    font-size: 26px;
+    margin: 14px 0 10px;
+  }
+
+  .modal-box .full-description {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0 0 12px;
+  }
+
+  .modal-box .faq-notice {
+    margin: 12px 0;
+    padding: 9px 12px;
+  }
+
+  .modal-box label {
+    margin: 14px 0 7px;
+  }
+
+  .modal-box select {
+    padding: 10px;
+  }
+
+  .modal-box .availability {
+    margin-top: 10px;
+  }
+
+  .modal-box .quantity button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .modal-box .total {
+    margin-top: 16px;
+    font-size: 22px;
+  }
+
+  .modal-box .final-sale-notice {
+    margin-top: 12px;
+    font-size: 13px;
+  }
+
+  .modal-box .add-cart {
+    padding: 12px;
+  }
+
+}
+
 </style>
 </head>
 
@@ -1199,8 +1280,10 @@ select {
     </div>
 
     <div class="total">
+
       Total:
       <span id="total">$36.00</span>
+
     </div>
 
     <p class="final-sale-notice">
@@ -1309,7 +1392,9 @@ select {
     </div>
 
     <div class="total">
+
       Total: <span>$36.00</span>
+
     </div>
 
     <p class="final-sale-notice">
@@ -1409,7 +1494,9 @@ select {
     </div>
 
     <div class="total">
+
       Total: <span>$36.00</span>
+
     </div>
 
     <p class="final-sale-notice">
@@ -1534,29 +1621,40 @@ select {
 /* CART HELPERS */
 
 function getCart() {
+
   try {
+
     return JSON.parse(
       localStorage.getItem("ravensScoopsCart")
     ) || [];
+
   }
+
   catch (error) {
+
     return [];
+
   }
+
 }
 
 function saveCart(cart) {
+
   localStorage.setItem(
     "ravensScoopsCart",
     JSON.stringify(cart)
   );
+
 }
 
 function itemIsInCart(id) {
+
   const cart = getCart();
 
   return cart.some(
     item => item.id === id
   );
+
 }
 
 function addItemToCart(item) {
@@ -1568,8 +1666,10 @@ function addItemToCart(item) {
   );
 
   if (!alreadyInCart) {
+
     cart.push(item);
     saveCart(cart);
+
   }
 
 }
@@ -1677,10 +1777,15 @@ function addWitchyToCart() {
   };
 
   if (index >= 0) {
+
     cart[index] = item;
+
   }
+
   else {
+
     cart.push(item);
+
   }
 
   saveCart(cart);
@@ -1743,6 +1848,7 @@ function updateWitchyCartButton() {
       '<a href="checkout.html" style="color:#d99582;">View Cart</a>';
 
   }
+
   else {
 
     message.textContent = "";
@@ -1757,7 +1863,9 @@ window.addEventListener("storage", function(event) {
     event.key === "ravensScoopsCart" ||
     event.key === null
   ) {
+
     updateWitchyCartButton();
+
   }
 
 });
@@ -1856,15 +1964,21 @@ window.onclick = function(event) {
     document.getElementById("afterDarkModal");
 
   if (event.target === witchyModal) {
+
     closeProduct();
+
   }
 
   if (event.target === catModal) {
+
     closeCatProduct();
+
   }
 
   if (event.target === afterDarkModal) {
+
     closeAfterDarkProduct();
+
   }
 
 };
